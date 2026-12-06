@@ -1,0 +1,12 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "throwing_practice",
+    "name": "Throwing Practice",
+    "authors": [ "solidheron" ],
+    "description": "Adds a throwing practice recipe .",
+    "category": "content",
+    "dependencies": [ "bn" ],
+    "lua_api_version": 2
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "type": "GENERIC",
+    "id": "throwing_practice",
+    "name": { "str": "throwing practice" },
+    "description": "A placeholder for throwing practice. It should vanish as soon as practice is done. practice in 5 min increments craft. multi craft to string more. there is no level up pop-up to stop crafting",
+    "weight": "1 g",
+    "volume": "1 ml",
+    "symbol": "?",
+    "color": "white"
+  },
+  {
+    "type": "recipe",
+    "result": "throwing_practice",
+    "id_suffix": "beginner",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
+    "skill_used": "throw",
+    "difficulty": 0,
+    "time": "5 m",
+    "autolearn": true,
+    "tools": [ [ [ "rock", -1 ] ] ]
+  }
+]
